@@ -1,0 +1,27 @@
+LIBRARY MANAGEMENT SYSTEM - PARTIAL IMPLEMENTATION
+Demo date: 2026-11-30. All data is in memory.
+
+UC1 - BORROW ITEM
+Alice borrowed: The Hobbit
+Checkout: 2026-11-30; due: 2026-12-21
+Copy status: ON_LOAN; session loans: 1
+
+UC3 - RESERVE UNAVAILABLE ITEM
+Bob reserved the title. Status: PENDING
+Bob's queue position: 1
+Carol's queue position: 2
+
+UC2 - RETURN ITEM WITH A WAITING RESERVATION
+NOTIFICATION: Member M002, title T001 is ready for pickup (3-day hold).
+Alice's loan closed: true; late: false
+Copy status: ON_HOLD_SHELF
+Bob's reservation: READY; pickup deadline: 2026-12-04
+Carol is still waiting. Queue position: 1
+
+UC1 - HELD-COPY PICKUP
+Carol's attempt refused: Copy C001 is not available to this member
+Bob picked up the held copy. Due: 2026-12-22
+Reservation status: FULFILLED
+Copy status: ON_LOAN
+
+Demonstration completed successfully.

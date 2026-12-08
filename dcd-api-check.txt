@@ -1,0 +1,17 @@
+PASS: LibrarySystem: 6 public operation(s) match dcd.drawio
+PASS: Library: 7 public operation(s) match dcd.drawio
+PASS: Title: 10 public operation(s) match dcd.drawio
+PASS: Reservation: 5 public operation(s) match dcd.drawio
+PASS: Copy: 6 public operation(s) match dcd.drawio
+PASS: Member: 7 public operation(s) match dcd.drawio
+PASS: Loan: 4 public operation(s) match dcd.drawio
+PASS: Librarian: 0 public operation(s) match dcd.drawio
+PASS: NotificationService: 1 public operation(s) match dcd.drawio
+PASS: ConsoleNotificationService: 1 public operation(s) match dcd.drawio
+PASS: ItemType: 1 public operation(s) match dcd.drawio
+PASS: CopyStatus: 0 public operation(s) match dcd.drawio
+PASS: MemberStatus: 0 public operation(s) match dcd.drawio
+PASS: ReservationStatus: 0 public operation(s) match dcd.drawio
+
+All public DCD operation names, parameter types, and return types match.
+Constructors, Java-generated enum methods, and non-public helpers are excluded.

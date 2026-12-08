@@ -1,0 +1,40 @@
+PASS: Book checkout creates linked loan with a 21-day due date
+PASS: Audiobook uses 14 days
+PASS: DVD uses 7 days
+PASS: Borrow requires an identified member
+PASS: Unknown member is refused
+PASS: Unknown copy is refused without creating a loan
+PASS: Inactive member cannot borrow
+PASS: The sixth active loan is rejected
+PASS: An overdue loan blocks a new loan
+PASS: A loan due today is not overdue
+PASS: A copy cannot be on loan to two members
+PASS: Lost copies cannot be borrowed
+PASS: Checkout accumulates loans and returns an immutable session result
+PASS: Starting another checkout does not replace the current member
+PASS: Return without reservations closes the loan and releases the copy
+PASS: Late returns stay in history but no longer block borrowing
+PASS: A second return is rejected
+PASS: Return date cannot precede checkout
+PASS: Cannot reserve when a copy is available
+PASS: Reservation links member and title and records its request date
+PASS: Duplicate pending reservations are rejected
+PASS: Duplicate ready reservations are rejected
+PASS: Inactive members cannot reserve
+PASS: Members cannot reserve a title they already have on loan
+PASS: Unknown member and title IDs are refused for reservations
+PASS: Return allocates the oldest pending reservation and notifies once
+PASS: Another member cannot borrow a held copy
+PASS: Held-copy pickup fulfills the reservation and creates a new loan
+PASS: The next queued member receives the next returned copy
+PASS: Cancelled pending reservations are skipped
+PASS: Cancelling a ready hold releases it and the next operation advances the queue
+PASS: Hold pickup is allowed on the pickup deadline
+PASS: Expired holds pass to the next pending member
+PASS: Expired holds without a queue release the copy
+PASS: Two returned copies are allocated to different waiting members
+PASS: Invalid reservation state transitions are rejected
+PASS: Search supports case-insensitive creator/title matching and type filtering
+PASS: Duplicate IDs and mismatched association links are rejected
+
+All 38 behavioral tests passed.
